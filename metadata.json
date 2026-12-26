@@ -1,0 +1,6 @@
+{
+  "name": "Harbor Browser",
+  "description": "A fast, calm, privacy-respecting web browser built for Android phones and tablets. View features, release notes, and official APK downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
