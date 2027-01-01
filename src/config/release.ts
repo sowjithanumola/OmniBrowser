@@ -68,20 +68,20 @@ export const SITE_CONFIG: BrowserReleaseConfig = {
     contactEmail: 'hello@omnibrowser.app',
     supportEmail: 'support@omnibrowser.app',
     repoUrl: 'https://github.com/sowjithanumola/Omni-Browser',
-    releasesUrl: 'https://github.com/sowjithanumola/Omni-Browser/releases/tag/v1.0.0',
+    releasesUrl: 'https://github.com/sowjithanumola/Omni-Browser/releases/tag/v1.0.1',
     lastUpdatedLegal: 'December 26, 2026',
   },
   release: {
-    version: '1.0.0',
-    releaseDate: 'December 26, 2026',
-    apkUrl: 'https://github.com/sowjithanumola/Omni-Browser/releases/download/v1.0.0/app-debug.apk',
+    version: '1.0.1',
+    releaseDate: 'January 1, 2027',
+    apkUrl: 'https://github.com/sowjithanumola/Omni-Browser/releases/download/v1.0.1/app-debug.apk',
     apkFileName: 'app-debug.apk',
-    fileSize: '23.3 MB',
+    fileSize: '19.7 MB',
     minAndroid: 'Android 7.0 (API 24) or newer',
-    architecture: 'Android APK (v1.0.0 build)',
-    sha256: '0053cb180777acc5f23cd507450bea9a58a2953f0075af78412076f01566e541',
+    architecture: 'Android APK (v1.0.1 build)',
+    sha256: '7e7029d08d8dea3a73e5671e8884f1424790cc6fda515aa2016139b545be4ec2',
     releaseNotesSummary:
-      'The first official public release of Omni Browser for Android smartphones and tablets, hosted directly on GitHub Releases.',
+      'A new update focused on improving stability, trimming unfinished AI dependencies, and refining the core Android browsing experience.',
   },
   features: [
     {
@@ -132,14 +132,34 @@ export const SITE_CONFIG: BrowserReleaseConfig = {
     {
       id: 'tools',
       index: '06',
-      title: 'Find in page, flyouts, and optional assistant',
+      title: 'Find in page and compact toolbar flyouts',
       summary:
-        'Everyday tools live neatly inside the toolbar and compact flyout menus, with an optional assistant panel when enabled.',
+        'Everyday browsing tools live neatly inside the toolbar and compact flyout menus for quick access on phones and tablets.',
       details:
-        'Powered by Android System WebView (Chromium) for modern web standards, fast page loading, and broad site compatibility.',
+        'Powered by Android System WebView (Chromium) for modern web standards, reliable page loading, and broad site compatibility.',
     },
   ],
   releases: [
+    {
+      version: '1.0.1',
+      date: 'January 1, 2027',
+      channel: 'GitHub Release',
+      summary:
+        'Stability and cleanup update removing unfinished AI features and related dependencies while retaining all core browsing functionality.',
+      added: [
+        'Verified v1.0.1 APK release published on GitHub Releases.',
+        'Retained core browsing, tabs, bookmarks, history, and privacy functionality.',
+      ],
+      improved: [
+        'Improved project structure and app configuration.',
+        'Reduced APK size from 23.3 MB to 19.7 MB by removing unused dependencies.',
+        'Improved overall browsing reliability.',
+      ],
+      fixed: [
+        'Removed unfinished AI features and related dependencies.',
+        'Fixed build-related issues.',
+      ],
+    },
     {
       version: '1.0.0',
       date: 'December 26, 2026',
